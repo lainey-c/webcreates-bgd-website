@@ -404,7 +404,11 @@ main {
     width: 50%;
 }
 
-.about_text1 h1,
+.about_text1 h1{
+    text-align: left;
+    color: #7b9ea8;
+
+}
 .about_text1 p {
     color: #7b9ea8;
 }
@@ -688,6 +692,10 @@ footer {
         width: 100%;
         text-align: center;
     }
+     .about_text1 h1 {
+        text-align: center;
+    }
+
 
     .about_bottom_imgs {
         flex-direction: column;
